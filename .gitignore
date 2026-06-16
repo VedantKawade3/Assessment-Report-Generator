@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+.env
+
+B12_Assessment_Report_Generator.docx
